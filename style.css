@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: rgb(219, 218, 130);
+    font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+body{
+    background-color: rgb(219, 218, 130);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.landing-pai{
+    display: flex;
+    width: 1300px;
+    height: 600px;
+    background: url('boloFundo\ -\ Copia.png');
+    background-size: cover;
+    border-radius: 25px;
+    box-shadow: 15px 15px 20px rgb(125, 82, 17);
+}
+
+.subtitle span{
+    color: rgb(178, 104, 104);
+}
+
+.landing-pai {
+    color: rgb(203, 123, 57);
+}
+.lado-esquerdo{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+
+.lado-direito{
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+
+}
+.lado-direito img{
+    filter: drop-shadow(15px 15px 20px rgb(90, 21, 21));
+    width: 480px;
+    height: 640px;
+}
+.lado-esquerdo h2{
+    font-size: 30px;
+}
+.texto{
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+.dados{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.dados input{
+    padding: 5px;
+}
+.dados button{
+    padding: 5px;
+    background-color: rgb(37, 30, 65);
+    color: bisque;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 15px;
+}
+.dados button:hover{
+    background-color: rgb(182, 167, 223);
+    color: black;
+    font-size: 15px;
+}
+.lado-esquerdo img{
+    width: 100px;
+    height: 100px;
+}
+
+.destaque{
+    color: rgb(197, 190, 170);
+}
